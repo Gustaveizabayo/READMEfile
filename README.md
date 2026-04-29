@@ -1,4 +1,4 @@
-# <img src="assets/header.png" width="100%" alt="Tech Header" />
+
 
 <div align="center">
   <img src="assets/profile.jpg" width="150" height="150" style="border-radius: 50%;" alt="Gustave Izabayo" />
