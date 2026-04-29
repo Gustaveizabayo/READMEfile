@@ -1,18 +1,26 @@
-# 👋 Hello, I'm Gustave Izabayo
+# <img src="assets/header.png" width="100%" alt="Tech Header" />
 
-### **Full-Stack Engineer & AI Developer at LIGHTMGROUP**
+<div align="center">
+  <img src="assets/profile.jpg" width="150" height="150" style="border-radius: 50%;" alt="Gustave Izabayo" />
+  
+  <h1>
+    <a href="https://git.io/typing-svg">
+      <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=35&pause=1000&color=0052FF&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Gustave+Izabayo;Full-Stack+Engineer;AI+Developer+%40+LIGHTMGROUP;Building+Scalable+SaaS+Solutions" alt="Typing SVG" />
+    </a>
+  </h1>
 
-<p align="left">
-  <a href="https://gustave.dev">
-    <img src="https://img.shields.io/badge/Portfolio-%23121011.svg?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio">
-  </a>
-  <a href="https://lightmgroup.com">
-    <img src="https://img.shields.io/badge/LIGHTMGROUP-%230052FF.svg?style=for-the-badge&logo=micro-strategy&logoColor=white" alt="LIGHTMGROUP">
-  </a>
-  <a href="mailto:izabayogustave@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-</p>
+  <p align="center">
+    <a href="https://portofolio-five-navy.vercel.app/">
+      <img src="https://img.shields.io/badge/Portfolio-%23121011.svg?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio">
+    </a>
+    <a href="https://lightmgroup.com">
+      <img src="https://img.shields.io/badge/LIGHTMGROUP-%230052FF.svg?style=for-the-badge&logo=micro-strategy&logoColor=white" alt="LIGHTMGROUP">
+    </a>
+    <a href="mailto:izabayogustave54@gmail.com">
+      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+    </a>
+  </p>
+</div>
 
 ---
 
@@ -54,7 +62,6 @@ An offline, plug-and-play digital education server designed for disconnected com
 *   **Scalable & Localized:** Content tailored to specific schools and regional educational needs.
 *   **Result:** Successfully bridging the digital divide for thousands of students in rural Africa.
 
-
 ---
 
 ### **🛠️ Tech Stack**
@@ -88,4 +95,4 @@ Open to building:
 *   🌍 **NGO / Government systems**
 *   💡 **Startup MVPs**
 
-📧 **Email:** [izabayogustave@gmail.com](mailto:izabayogustave@gmail.com)
+📧 **Email:** [izabayogustave54@gmail.com](mailto:izabayogustave54@gmail.com)
