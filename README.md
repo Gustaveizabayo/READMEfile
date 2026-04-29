@@ -1,7 +1,8 @@
 
 
 <div align="center">
-  <img src="assets/profile.jpg" width="150" height="150" style="border-radius: 50%;" alt="Gustave Izabayo" />
+  <img src="https://images.weserv.nl/?url=https://github.com/Gustaveizabayo/READMEfile/raw/main/assets/profile.jpg&w=300&h=300&fit=cover&mask=circle&sharp=5" width="150" height="150" alt="Gustave Izabayo" />
+
   
   <h1>
     <a href="https://git.io/typing-svg">
